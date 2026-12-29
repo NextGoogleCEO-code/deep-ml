@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:47:55.706Z",
+  "generated_at": "2026-12-29T12:05:55.928Z",
   "items": {
     "problem:34": {
       "kind": "problem",
@@ -148,6 +148,19 @@
       "path": "math/0040-logistic-regression-as-maximum-likelihood",
       "first_solved_at": "2026-12-29T11:47:53.911Z",
       "last_pushed_at": "2026-12-29T11:47:53.911Z"
+    },
+    "problem:104": {
+      "kind": "problem",
+      "id": "104",
+      "title": "Binary Classification with Logistic Regression",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/104",
+      "path": "problems/0104-binary-classification-with-logistic-regression",
+      "first_solved_at": "2026-12-29T12:05:53.978Z",
+      "last_pushed_at": "2026-12-29T12:05:53.978Z",
+      "language": "python",
+      "lines": 21
     }
   }
 }
