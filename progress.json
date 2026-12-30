@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:52:39.877Z",
+  "generated_at": "2026-12-30T09:54:15.012Z",
   "items": {
     "problem:34": {
       "kind": "problem",
@@ -213,6 +213,19 @@
       "last_pushed_at": "2026-12-30T09:52:39.200Z",
       "language": "python",
       "lines": 10
+    },
+    "problem:61": {
+      "kind": "problem",
+      "id": "61",
+      "title": "Implement F-Score Calculation for Binary Classification",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/61",
+      "path": "problems/0061-implement-f-score-calculation-for-binary-classification",
+      "first_solved_at": "2026-12-30T09:54:11.669Z",
+      "last_pushed_at": "2026-12-30T09:54:11.669Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
