@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:29:09.445Z",
+  "generated_at": "2027-01-01T08:51:24.443Z",
   "items": {
     "problem:34": {
       "kind": "problem",
@@ -315,6 +315,17 @@
       "last_pushed_at": "2026-12-30T15:29:08.541Z",
       "language": "python",
       "lines": 30
+    },
+    "math:39": {
+      "kind": "math",
+      "id": "39",
+      "title": "Bias–Variance Decomposition",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/39",
+      "path": "math/0039-bias-variance-decomposition",
+      "first_solved_at": "2027-01-01T08:51:23.073Z",
+      "last_pushed_at": "2027-01-01T08:51:23.073Z"
     }
   }
 }

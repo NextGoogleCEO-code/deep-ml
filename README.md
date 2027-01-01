@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**25** solved · 16 problems · 4 labs · 5 math · 0 intuition
+**26** solved · 16 problems · 4 labs · 6 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-16 | [solution](math/0001-derivatives-and-gradients) |
 | [Descriptive Statistics](https://www.deep-ml.com/math-problems/18) | easy | 2026-12-16 | [solution](math/0018-descriptive-statistics) |
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-16 | [solution](math/0005-gradient-descent-updates) |
+| [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2027-01-01 | [solution](math/0039-bias-variance-decomposition) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-29 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-30 | [solution](math/0031-regularization-and-generalization) |
 
