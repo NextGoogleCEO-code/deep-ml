@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:55:47.262Z",
+  "generated_at": "2027-01-01T08:57:33.026Z",
   "items": {
     "problem:34": {
       "kind": "problem",
@@ -348,6 +348,17 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2027-01-01T08:55:46.564Z",
       "last_pushed_at": "2027-01-01T08:55:46.564Z"
+    },
+    "math:24": {
+      "kind": "math",
+      "id": "24",
+      "title": "Information Theory: Entropy",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/24",
+      "path": "math/0024-information-theory-entropy",
+      "first_solved_at": "2027-01-01T08:57:32.216Z",
+      "last_pushed_at": "2027-01-01T08:57:32.216Z"
     }
   }
 }

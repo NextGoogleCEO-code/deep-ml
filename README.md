@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**28** solved · 16 problems · 4 labs · 8 math · 0 intuition
+**29** solved · 16 problems · 4 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Descent Updates](https://www.deep-ml.com/math-problems/5) | easy | 2026-12-16 | [solution](math/0005-gradient-descent-updates) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2027-01-01 | [solution](math/0039-bias-variance-decomposition) |
 | [Covariance and Correlation](https://www.deep-ml.com/math-problems/17) | medium | 2027-01-01 | [solution](math/0017-covariance-and-correlation) |
+| [Information Theory: Entropy](https://www.deep-ml.com/math-problems/24) | medium | 2027-01-01 | [solution](math/0024-information-theory-entropy) |
 | [Logistic Regression as Maximum Likelihood](https://www.deep-ml.com/math-problems/40) | medium | 2026-12-29 | [solution](math/0040-logistic-regression-as-maximum-likelihood) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2027-01-01 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-30 | [solution](math/0031-regularization-and-generalization) |
