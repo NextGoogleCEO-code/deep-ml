@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:57:33.026Z",
+  "generated_at": "2027-01-01T09:05:22.240Z",
   "items": {
     "problem:34": {
       "kind": "problem",
@@ -359,6 +359,17 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2027-01-01T08:57:32.216Z",
       "last_pushed_at": "2027-01-01T08:57:32.216Z"
+    },
+    "math:26": {
+      "kind": "math",
+      "id": "26",
+      "title": "Maximum Likelihood and MAP",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/26",
+      "path": "math/0026-maximum-likelihood-and-map",
+      "first_solved_at": "2027-01-01T09:05:21.627Z",
+      "last_pushed_at": "2027-01-01T09:05:21.627Z"
     }
   }
 }
